@@ -1,0 +1,6 @@
+{"_id":"frost-home","_type":"page","hero":{"_type":"reference","_ref":"frost-autumn"},"offers":[{"_type":"offer","offerId":"furnace-check","market":"Omaha","price":129,"currency":"USD"}]}
+{"_id":"frost-faq","_type":"page","items":[{"_type":"offer","offerId":"furnace-check","market":"Omaha","price":"89.00","currency":"USD"}]}
+{"_id":"frost-autumn","_type":"promotion","promoCode":"AUTUMN","validThrough":"2026-11-30"}
+{"_id":"frost-spring","_type":"offer","offerId":"furnace-check","market":"Omaha","price":99,"currency":"USD","validFrom":"2027-03-01"}
+{"_id":"drafts.frost-faq","_type":"page","items":[{"_type":"offer","offerId":"furnace-check","market":"Omaha","price":109,"currency":"USD"}]}
+{"_id":"versions.winter.frost-home","_type":"page","offers":[{"_type":"offer","offerId":"furnace-check","market":"Omaha","price":79,"currency":"USD"}]}

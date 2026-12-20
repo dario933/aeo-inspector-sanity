@@ -1,0 +1,10 @@
+# Keep private exports and archives out of this repository.
+*.ndjson
+!skills/aeo-inspector-sanity/assets/demo.ndjson
+*.jsonl
+*.tgz
+*.tar
+*.tar.gz
+*.zip
+.env*
+node_modules/

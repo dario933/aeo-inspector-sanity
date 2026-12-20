@@ -1,0 +1,4 @@
+interface:
+  display_name: "AEO Inspector for Sanity"
+  short_description: "Spot expired offers and conflicting prices in Sanity"
+  default_prompt: "Use $aeo-inspector-sanity to review my local Sanity export for expired promotions and conflicting prices."
